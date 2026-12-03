@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
 <!-- ARTIFACT-HEAD-START -->
 <title>Hierarchical Step Decomposition</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -27,18 +28,7 @@
   --ours: #edf4ff;
   --font-body: "Noto Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #121316; --fg: #e8e8ec; --muted: #a0a2ad; --rule: #2a2b31; --surface: #1b1c21;
-    --accent: #7fb0ff; --btn-bg: #e8e8ec; --btn-fg: #121316; --ours: #1b2a42;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #121316; --fg: #e8e8ec; --muted: #a0a2ad; --rule: #2a2b31; --surface: #1b1c21;
-  --accent: #7fb0ff; --btn-bg: #e8e8ec; --btn-fg: #121316; --ours: #1b2a42;
-  color-scheme: dark;
+  color-scheme: only light;
 }
 
 * { box-sizing: border-box; }
